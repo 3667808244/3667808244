@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstddef>
 #include <filesystem>
 
 #include "ezml/error.hpp"
@@ -35,6 +36,8 @@ namespace ezml::surface {
 						  types::Radius end = math::pi * 2);
 
 			void draw_surface(const Surface &surface);
+
+			void draw_bezier(const std::span<types::Pos2> control_points, std::size_t segment_count = 32);
 
 			void clear(types::RgbaColor background = { 0, 0, 0, 0 });
 
