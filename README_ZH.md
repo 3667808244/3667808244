@@ -6,18 +6,18 @@
 
 我一般写 C++ 和 Python。
 
-我通常使用 OpenCode 和 Deepseek Harness 等 AI 工具来辅助开发。
-(虽然EazyMake项目有CLAUDE.md, 但是我已经不用Claude Code了)。
+我重度使用 Deepseek Harness 等 AI 工具来辅助开发。
+（虽然EazyMake项目有CLAUDE.md, 但是我已经不用Claude Code了）。
 
-曾经学过 Rust, 被所有权劝退了(可能是C++写多了)。
+曾经学过 Rust, 被所有权劝退了（可能是C++写多了）。
 
 邮箱：3667808244@qq.com
 
 🌱 我目前正在学习······
 
 EazyMake目前是我最大的项目,实现了一个简单的C++构建工具,
-灵感主要来自于Arduino IDE(包结构)和Cargo(CLI),
-虽然包结构已经和Arduino IDE的天差地别了(其实有点像Cargo)。
+灵感主要来自于Arduino IDE（包结构）和Cargo（CLI）,
+虽然包结构已经和Arduino IDE的天差地别了（其实有点像Cargo）。
 
 一些类似日记的东西[note.md](note.md)
 
@@ -25,7 +25,7 @@ EazyMake目前是我最大的项目,实现了一个简单的C++构建工具,
 
 ## 关于EazyMake更新频率的调整
 
-因为我学业方面的原因,EazyMake在未来4~5个月(26/09 ~ 27/01)内跟新频率应该会大幅下降,
+因为我学业方面的原因,EazyMake在未来4~5个月（26/09 ~ 27/01）内跟新频率应该会大幅下降,
 更新频率可能会从两天一次降到一周一次,
 可能只修bug不加新功能,版本号应该会稳定在~~1.4.x~~ 1.5.x。
 
@@ -63,6 +63,7 @@ c/cpp项目中构建系统是必不可少的一部分,目前最主流的解决�
 
 自然去中心化仓库有许多优点,
 但是对于我来说最主要的原因是维护一个完全中心化的仓库的成本太高了。
+并且正常的开发者都不会不装git吧。
 
 ---
 
@@ -71,4 +72,4 @@ c/cpp项目中构建系统是必不可少的一部分,目前最主流的解决�
 本仓库采用分区授权:
 
 - [`codes/`](codes)目录下的代码使用 [MIT协议](codes/LICENSE) 授权。
-- 其他内容(文档、笔记等文本)使用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权,详见 [LICENSE](LICENSE)。
+- 其他内容（文档、笔记等文本）使用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权,详见 [LICENSE](LICENSE)。

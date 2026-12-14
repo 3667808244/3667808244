@@ -6,7 +6,7 @@ English · [中文](README_ZH.md)(original text)
 
 I usually write C++ and Python.
 
-I often use AI tools like OpenCode and Deepseek Harness to assist development.
+I heavily use AI tools like Deepseek Harness to assist development.
 (Although the EazyMake project has a CLAUDE.md, I no longer use Claude Code.)
 
 I once learned Rust, but was discouraged by its ownership rules (probably because I write too much C++).
@@ -19,7 +19,7 @@ EazyMake is currently my largest project, implementing a simple C++ build tool.
 Its inspiration mainly comes from Arduino IDE (packages) and Cargo (CLI),
 although the package structure has already become very different from Arduino IDE (it's actually a bit like Cargo).
 
-Some diary-like notes: [note.md](note.md)
+Some diary-like stuff: [note.md](note.md)
 
 ---
 
@@ -62,6 +62,7 @@ So I wrote EazyMake, committed to building a build tool that is easy to use and 
 
 Naturally, a decentralized repository has many advantages,
 but for me the main reason is that the cost of maintaining a fully centralized repository is too high.
+And no normal developer would skip installing git, right?
 
 ---
 
