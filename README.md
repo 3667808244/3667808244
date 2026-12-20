@@ -4,7 +4,7 @@ English · [中文](README_ZH.md)(original text)
 
 ---
 
-I usually write C++ and Python.
+I usually write C++.
 
 I heavily use AI tools like Deepseek Harness to assist development.
 (Although the EazyMake project has a CLAUDE.md, I no longer use Claude Code.)

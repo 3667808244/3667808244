@@ -4,7 +4,7 @@
 
 ---
 
-我一般写 C++ 和 Python。
+我常写 C++。
 
 我重度使用 Deepseek Harness 等 AI 工具来辅助开发。
 （虽然EazyMake项目有CLAUDE.md, 但是我已经不用Claude Code了）。
