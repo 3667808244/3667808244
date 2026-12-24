@@ -25,9 +25,8 @@ Some diary-like stuff: [note.md](note.md)
 
 ## About the adjustment of EazyMake update frequency
 
-Due to my academic workload, EazyMake's update frequency will drop significantly in the next 4~5 months (26/09 ~ 27/01).
-The update frequency may drop from once every two days to once a week.
-It may only fix bugs without adding new features, and the version number should stay at ~~1.4.x~~ 1.5.x.
+Due to my academic workload, EazyMake's update frequency will drop significantly in the next 1 month (27/01).
+The update frequency may drop from once every two days to once every two to three weeks.
 
 Of course, the above is just my personal adjustment. Contributions of any form are welcome, including code, third-party repositories, and more.
 
