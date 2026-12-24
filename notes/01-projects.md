@@ -3,6 +3,10 @@
 EazyMake 1.99.0（2.0.0-preview）计划已经完工
 [1.99.0计划](https://github.com/3667808244/EazyMake/tree/main/plans/1.99.x)
 
+待定部分会在接下来的一段时间内补齐
+
+2026-12-25
+
 ---
 
 EazyMake 2.0 preview 预计会在寒假推出，然后因为中考的缘故，
