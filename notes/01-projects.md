@@ -1,9 +1,19 @@
 # 项目与计划
 
-EazyMake 1.99.0（2.0.0-preview）计划已经完工
+EazyMake 1.99.0（2.0.0-preview）计划已经基本完工
 [1.99.0计划](https://github.com/3667808244/EazyMake/tree/main/plans/1.99.x)
 
-待定部分会在接下来的一段时间内补齐
+待定部分会在接下来的一段时间内补齐。
+
+EazyMake 1.99.0应该会在寒假末推出，大约27/1/20这样。
+
+EazyMake 1.99.0 最主要的新功能是vcpkg实验性兼容,以拓展EazyMake实际可用包数,
+不过vcpkg是基于CMake的,所以需要到配置中手动启用实验性功能,从CMake项目导入也归为了实验性功能。
+等vcpkg兼容性到可用级别之后,[ezmk-repo](https://github.com/3667808244/ezmk-repo)会逐个下架非utils包,
+并且使用vcpkg包不在需要特殊前缀。
+
+我们要的是易用,而不是专有。如果可以,我希望EazMake可以在不需要编写`CMakeLists.txt`的情况下,
+也可以和CMake深度交融,甚至可以和Makefile,Conon一起使用而不失易用性。
 
 2026-12-25
 
@@ -14,7 +24,7 @@ EazyMake 2.0 preview 预计会在寒假推出，然后因为中考的缘故，
 
 EazyMake 2.0 大概会进行大量重构和架构调整，
 所以我会在中考完之后把preview上的bug和文档不匹配的问题集中修一下，
-然后推出EazyMake的正式版本，
+然后推出EazyMake 2.0 的正式版本，
 
 欢迎提PR和Issues，我GitHub还是会去看的，
 如果有PR我也尽可能去处理，
